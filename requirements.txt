@@ -1,0 +1,17 @@
+# Core
+Flask==3.1.0
+opencv-python==4.11.0.86
+numpy==1.26.4
+
+# OCR (CPU)
+easyocr==1.7.2
+
+# Label Studio
+label-studio==1.14.0
+label-studio-ml==1.0.9
+
+# Config / Utils
+PyYAML==6.0.2
+Pillow==11.1.0
+pydantic==2.10.5
+requests==2.32.3

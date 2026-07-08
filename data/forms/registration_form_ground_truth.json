@@ -1,0 +1,101 @@
+{
+  "full_name": {
+    "bbox": {
+      "x": 50,
+      "y": 70,
+      "width": 400,
+      "height": 40
+    },
+    "ground_truth": "Anna Smith"
+  },
+  "date_of_birth": {
+    "bbox": {
+      "x": 500,
+      "y": 70,
+      "width": 200,
+      "height": 40
+    },
+    "ground_truth": "fox hello"
+  },
+  "address": {
+    "bbox": {
+      "x": 50,
+      "y": 140,
+      "width": 650,
+      "height": 40
+    },
+    "ground_truth": "81121"
+  },
+  "city": {
+    "bbox": {
+      "x": 50,
+      "y": 210,
+      "width": 300,
+      "height": 40
+    },
+    "ground_truth": "10/26/1993"
+  },
+  "state": {
+    "bbox": {
+      "x": 400,
+      "y": 210,
+      "width": 100,
+      "height": 40
+    },
+    "ground_truth": "thank ipsum fox"
+  },
+  "zip_code": {
+    "bbox": {
+      "x": 550,
+      "y": 210,
+      "width": 150,
+      "height": 40
+    },
+    "ground_truth": "you dolor brown"
+  },
+  "phone": {
+    "bbox": {
+      "x": 50,
+      "y": 280,
+      "width": 250,
+      "height": 40
+    },
+    "ground_truth": "you dolor brown"
+  },
+  "email": {
+    "bbox": {
+      "x": 350,
+      "y": 280,
+      "width": 350,
+      "height": 40
+    },
+    "ground_truth": "(251) 767-9856"
+  },
+  "occupation": {
+    "bbox": {
+      "x": 50,
+      "y": 350,
+      "width": 300,
+      "height": 40
+    },
+    "ground_truth": "(887) 765-7118"
+  },
+  "signature": {
+    "bbox": {
+      "x": 50,
+      "y": 440,
+      "width": 400,
+      "height": 60
+    },
+    "ground_truth": "(933) 765-9928"
+  },
+  "date": {
+    "bbox": {
+      "x": 500,
+      "y": 440,
+      "width": 200,
+      "height": 40
+    },
+    "ground_truth": "Jane Wilson"
+  }
+}

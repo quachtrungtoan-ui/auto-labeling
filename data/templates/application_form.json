@@ -1,0 +1,129 @@
+{
+  "template_name": "application_form",
+  "template_image": "application_form.png",
+  "original_image_width": 850,
+  "original_image_height": 650,
+  "fields": [
+    {
+      "id": "field_first_name",
+      "name": "first_name",
+      "type": "text",
+      "bbox": {
+        "x": 50,
+        "y": 80,
+        "width": 300,
+        "height": 40
+      }
+    },
+    {
+      "id": "field_last_name",
+      "name": "last_name",
+      "type": "text",
+      "bbox": {
+        "x": 400,
+        "y": 80,
+        "width": 300,
+        "height": 40
+      }
+    },
+    {
+      "id": "field_address",
+      "name": "address",
+      "type": "text",
+      "bbox": {
+        "x": 50,
+        "y": 160,
+        "width": 700,
+        "height": 40
+      }
+    },
+    {
+      "id": "field_phone",
+      "name": "phone",
+      "type": "text",
+      "bbox": {
+        "x": 50,
+        "y": 240,
+        "width": 250,
+        "height": 40
+      }
+    },
+    {
+      "id": "field_email",
+      "name": "email",
+      "type": "text",
+      "bbox": {
+        "x": 350,
+        "y": 240,
+        "width": 400,
+        "height": 40
+      }
+    },
+    {
+      "id": "field_education",
+      "name": "education",
+      "type": "text",
+      "bbox": {
+        "x": 50,
+        "y": 320,
+        "width": 350,
+        "height": 40
+      }
+    },
+    {
+      "id": "field_experience_years",
+      "name": "experience_years",
+      "type": "text",
+      "bbox": {
+        "x": 450,
+        "y": 320,
+        "width": 150,
+        "height": 40
+      }
+    },
+    {
+      "id": "field_previous_employer",
+      "name": "previous_employer",
+      "type": "text",
+      "bbox": {
+        "x": 50,
+        "y": 400,
+        "width": 400,
+        "height": 40
+      }
+    },
+    {
+      "id": "field_position",
+      "name": "position",
+      "type": "text",
+      "bbox": {
+        "x": 500,
+        "y": 400,
+        "width": 250,
+        "height": 40
+      }
+    },
+    {
+      "id": "field_signature",
+      "name": "signature",
+      "type": "text",
+      "bbox": {
+        "x": 50,
+        "y": 500,
+        "width": 450,
+        "height": 50
+      }
+    },
+    {
+      "id": "field_date",
+      "name": "date",
+      "type": "text",
+      "bbox": {
+        "x": 550,
+        "y": 500,
+        "width": 200,
+        "height": 40
+      }
+    }
+  ]
+}

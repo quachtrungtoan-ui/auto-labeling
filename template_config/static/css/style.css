@@ -1,0 +1,261 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #f0f2f5;
+    color: #1a1a2e;
+    height: 100vh;
+    overflow: hidden;
+}
+
+#app {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+header {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    color: #fff;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-shrink: 0;
+}
+
+header h1 {
+    font-size: 18px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.toolbar {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.status {
+    margin-left: auto;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 4px;
+    background: rgba(255,255,255,0.1);
+}
+
+.btn {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.15s;
+}
+
+.btn:hover { opacity: 0.85; transform: translateY(-1px); }
+.btn:active { transform: translateY(0); }
+
+.btn.primary { background: #4361ee; color: #fff; }
+.btn.secondary { background: #6c757d; color: #fff; }
+.btn.accent { background: #f72585; color: #fff; }
+.btn.danger { background: #dc3545; color: #fff; }
+
+.main-content {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+
+.canvas-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    overflow: auto;
+}
+
+.canvas-container canvas {
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    max-width: 100%;
+}
+
+.canvas-controls {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-top: 8px;
+    flex-wrap: wrap;
+}
+
+.canvas-controls label {
+    font-size: 12px;
+    color: #666;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.properties-panel {
+    width: 280px;
+    background: #fff;
+    border-left: 1px solid #dee2e6;
+    padding: 16px;
+    overflow-y: auto;
+    flex-shrink: 0;
+}
+
+.properties-panel h3 {
+    font-size: 14px;
+    margin-bottom: 12px;
+    color: #1a1a2e;
+}
+
+#noSelection {
+    color: #999;
+    font-size: 13px;
+    font-style: italic;
+}
+
+#fieldProps label {
+    display: block;
+    font-size: 12px;
+    color: #666;
+    margin-top: 10px;
+    margin-bottom: 4px;
+}
+
+#fieldProps input[type="text"],
+#fieldProps select {
+    width: 100%;
+    padding: 6px 10px;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+#fieldProps input[type="text"]:focus,
+#fieldProps select:focus {
+    outline: none;
+    border-color: #4361ee;
+}
+
+.pos-row {
+    display: flex;
+    gap: 16px;
+    margin-top: 4px;
+    font-size: 13px;
+    color: #333;
+}
+
+.pos-row span {
+    flex: 1;
+}
+
+input[type="range"] {
+    width: 100%;
+    margin-top: 4px;
+}
+
+.hidden { display: none !important; }
+
+/* Dialog */
+.dialog-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.dialog {
+    background: #fff;
+    border-radius: 12px;
+    padding: 24px;
+    min-width: 320px;
+    max-width: 500px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+}
+
+.dialog-wide {
+    min-width: 600px;
+    max-width: 800px;
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+.dialog h3 {
+    margin-bottom: 16px;
+}
+
+.dialog label {
+    display: block;
+    font-size: 12px;
+    color: #666;
+    margin-top: 8px;
+    margin-bottom: 4px;
+}
+
+.dialog input[type="text"],
+.dialog select {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.dialog-buttons {
+    display: flex;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+/* Crop preview grid */
+.crop-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 12px;
+}
+
+.crop-item {
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    padding: 8px;
+    background: #f8f9fa;
+}
+
+.crop-item img {
+    width: 100%;
+    border-radius: 4px;
+}
+
+.crop-item .crop-label {
+    font-size: 12px;
+    margin-top: 4px;
+    color: #666;
+    text-align: center;
+}
+
+/* Template list */
+#templateSelect {
+    width: 100%;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+#templateSelect option {
+    padding: 8px;
+}

@@ -1,0 +1,56 @@
+{
+  "respondent_name": {
+    "bbox": {
+      "x": 40,
+      "y": 60,
+      "width": 350,
+      "height": 40
+    },
+    "ground_truth": "2168 Cherry Ct"
+  },
+  "age": {
+    "bbox": {
+      "x": 450,
+      "y": 60,
+      "width": 100,
+      "height": 40
+    },
+    "ground_truth": "David Miller"
+  },
+  "feedback": {
+    "bbox": {
+      "x": 40,
+      "y": 140,
+      "width": 600,
+      "height": 80
+    },
+    "ground_truth": "05/06/1966"
+  },
+  "rating": {
+    "bbox": {
+      "x": 40,
+      "y": 260,
+      "width": 150,
+      "height": 40
+    },
+    "ground_truth": "fox hello"
+  },
+  "signature": {
+    "bbox": {
+      "x": 40,
+      "y": 360,
+      "width": 400,
+      "height": 50
+    },
+    "ground_truth": "Anna Garcia"
+  },
+  "date": {
+    "bbox": {
+      "x": 480,
+      "y": 360,
+      "width": 160,
+      "height": 40
+    },
+    "ground_truth": "53369"
+  }
+}

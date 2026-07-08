@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Template Configurator</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.3.1/fabric.min.js"></script>
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1> Form Template Configurator</h1>
+            <div class="toolbar">
+                <button id="btnUpload" class="btn primary">📁 Upload Form</button>
+                <input type="file" id="fileInput" accept="image/*" style="display:none">
+                <button id="btnSave" class="btn primary">💾 Save Config</button>
+                <button id="btnLoad" class="btn primary">📂 Load Config</button>
+                <button id="btnExport" class="btn secondary">📤 Export JSON</button>
+                <button id="btnPreview" class="btn secondary">👁 Preview Crops</button>
+                <span id="status" class="status"></span>
+            </div>
+        </header>
+
+        <div id="loadDialog" class="dialog-overlay hidden">
+            <div class="dialog">
+                <h3>Load Template Config</h3>
+                <select id="templateSelect" size="8"></select>
+                <div class="dialog-buttons">
+                    <button id="btnLoadConfirm" class="btn primary">Load</button>
+                    <button id="btnLoadDelete" class="btn danger">Delete</button>
+                    <button id="btnLoadCancel" class="btn secondary">Cancel</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="saveDialog" class="dialog-overlay hidden">
+            <div class="dialog">
+                <h3>Save Template Config</h3>
+                <label>Template Name:</label>
+                <input type="text" id="saveTemplateName" placeholder="template_name">
+                <label>Filename:</label>
+                <input type="text" id="saveFilename" placeholder="template_name.json">
+                <div class="dialog-buttons">
+                    <button id="btnSaveConfirm" class="btn primary">Save</button>
+                    <button id="btnSaveCancel" class="btn secondary">Cancel</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="cropPreviewDialog" class="dialog-overlay hidden">
+            <div class="dialog dialog-wide">
+                <h3>Field Crop Preview</h3>
+                <div id="cropPreviewContainer" class="crop-grid"></div>
+                <div class="dialog-buttons">
+                    <button id="btnCropClose" class="btn secondary">Close</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="canvas-container">
+                <canvas id="canvas" width="900" height="700"></canvas>
+                <div class="canvas-controls">
+                    <button id="btnAddField" class="btn accent">➕ Add Field</button>
+                    <button id="btnDeleteField" class="btn danger">🗑 Delete Selected</button>
+                    <label><input type="checkbox" id="chkSnap"> Snap to grid (20px)</label>
+                </div>
+            </div>
+
+            <div class="properties-panel" id="propertiesPanel">
+                <h3>Field Properties</h3>
+                <div id="noSelection">Click a field to edit properties</div>
+                <div id="fieldProps" class="hidden">
+                    <label>Name</label>
+                    <input type="text" id="propName" placeholder="field_name">
+
+                    <label>Type</label>
+                    <select id="propType">
+                        <option value="text">Text</option>
+                        <option value="number">Number</option>
+                        <option value="date">Date</option>
+                        <option value="checkbox">Checkbox</option>
+                        <option value="signature">Signature</option>
+                    </select>
+
+                    <label>Position</label>
+                    <div class="pos-row">
+                        <span>X: <span id="propX">0</span></span>
+                        <span>Y: <span id="propY">0</span></span>
+                    </div>
+                    <div class="pos-row">
+                        <span>W: <span id="propW">100</span></span>
+                        <span>H: <span id="propH">40</span></span>
+                    </div>
+
+                    <label>Scale</label>
+                    <div class="pos-row">
+                        <label>Width <input type="range" id="propWidthSlider" min="20" max="800" value="100"></label>
+                        <label>Height <input type="range" id="propHeightSlider" min="10" max="400" value="40"></label>
+                    </div>
+
+                    <button id="btnApplyProps" class="btn primary">Apply</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/canvas.js"></script>
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+{
+  "first_name": {
+    "bbox": {
+      "x": 50,
+      "y": 80,
+      "width": 300,
+      "height": 40
+    },
+    "ground_truth": "James Garcia"
+  },
+  "last_name": {
+    "bbox": {
+      "x": 400,
+      "y": 80,
+      "width": 300,
+      "height": 40
+    },
+    "ground_truth": "10/26/1993"
+  },
+  "address": {
+    "bbox": {
+      "x": 50,
+      "y": 160,
+      "width": 700,
+      "height": 40
+    },
+    "ground_truth": "(476) 755-4598"
+  },
+  "phone": {
+    "bbox": {
+      "x": 50,
+      "y": 240,
+      "width": 250,
+      "height": 40
+    },
+    "ground_truth": "thank ipsum fox"
+  },
+  "email": {
+    "bbox": {
+      "x": 350,
+      "y": 240,
+      "width": 400,
+      "height": 40
+    },
+    "ground_truth": "Thomas Smith"
+  },
+  "education": {
+    "bbox": {
+      "x": 50,
+      "y": 320,
+      "width": 350,
+      "height": 40
+    },
+    "ground_truth": "fox hello"
+  },
+  "experience_years": {
+    "bbox": {
+      "x": 450,
+      "y": 320,
+      "width": 150,
+      "height": 40
+    },
+    "ground_truth": "10/26/1993"
+  },
+  "previous_employer": {
+    "bbox": {
+      "x": 50,
+      "y": 400,
+      "width": 400,
+      "height": 40
+    },
+    "ground_truth": "05/12/1962"
+  },
+  "position": {
+    "bbox": {
+      "x": 500,
+      "y": 400,
+      "width": 250,
+      "height": 40
+    },
+    "ground_truth": "Anna Smith"
+  },
+  "signature": {
+    "bbox": {
+      "x": 50,
+      "y": 500,
+      "width": 450,
+      "height": 50
+    },
+    "ground_truth": "05/02/1960"
+  },
+  "date": {
+    "bbox": {
+      "x": 550,
+      "y": 500,
+      "width": 200,
+      "height": 40
+    },
+    "ground_truth": "quick thank sample world"
+  }
+}

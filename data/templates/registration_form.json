@@ -1,0 +1,129 @@
+{
+  "template_name": "registration_form",
+  "template_image": "registration_form.png",
+  "original_image_width": 800,
+  "original_image_height": 600,
+  "fields": [
+    {
+      "id": "field_full_name",
+      "name": "full_name",
+      "type": "text",
+      "bbox": {
+        "x": 50,
+        "y": 70,
+        "width": 400,
+        "height": 40
+      }
+    },
+    {
+      "id": "field_date_of_birth",
+      "name": "date_of_birth",
+      "type": "text",
+      "bbox": {
+        "x": 500,
+        "y": 70,
+        "width": 200,
+        "height": 40
+      }
+    },
+    {
+      "id": "field_address",
+      "name": "address",
+      "type": "text",
+      "bbox": {
+        "x": 50,
+        "y": 140,
+        "width": 650,
+        "height": 40
+      }
+    },
+    {
+      "id": "field_city",
+      "name": "city",
+      "type": "text",
+      "bbox": {
+        "x": 50,
+        "y": 210,
+        "width": 300,
+        "height": 40
+      }
+    },
+    {
+      "id": "field_state",
+      "name": "state",
+      "type": "text",
+      "bbox": {
+        "x": 400,
+        "y": 210,
+        "width": 100,
+        "height": 40
+      }
+    },
+    {
+      "id": "field_zip_code",
+      "name": "zip_code",
+      "type": "text",
+      "bbox": {
+        "x": 550,
+        "y": 210,
+        "width": 150,
+        "height": 40
+      }
+    },
+    {
+      "id": "field_phone",
+      "name": "phone",
+      "type": "text",
+      "bbox": {
+        "x": 50,
+        "y": 280,
+        "width": 250,
+        "height": 40
+      }
+    },
+    {
+      "id": "field_email",
+      "name": "email",
+      "type": "text",
+      "bbox": {
+        "x": 350,
+        "y": 280,
+        "width": 350,
+        "height": 40
+      }
+    },
+    {
+      "id": "field_occupation",
+      "name": "occupation",
+      "type": "text",
+      "bbox": {
+        "x": 50,
+        "y": 350,
+        "width": 300,
+        "height": 40
+      }
+    },
+    {
+      "id": "field_signature",
+      "name": "signature",
+      "type": "text",
+      "bbox": {
+        "x": 50,
+        "y": 440,
+        "width": 400,
+        "height": 60
+      }
+    },
+    {
+      "id": "field_date",
+      "name": "date",
+      "type": "text",
+      "bbox": {
+        "x": 500,
+        "y": 440,
+        "width": 200,
+        "height": 40
+      }
+    }
+  ]
+}

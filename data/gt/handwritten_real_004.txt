@@ -1,0 +1,1 @@
+Surname: Cooper  Given: Ernest  Sex: Male  Born: 1857  Origin: England
